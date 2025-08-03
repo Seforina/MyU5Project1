@@ -1,0 +1,33 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/9/OJ/9MHHMH0XHVZ04YDZ7NPC32.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/9/Q2/TOKV0KMMZ7RIQ78R0UEDQL.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/7/DF/1GID8P6B00XRWKYCXU7HT1.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/7/5X/6EW8RE9VA2GGHRWK614FCI.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/3/CP/XRLOR3HVYVHJA3N9PKGXZH.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/5/DI/1JZHHCOBVQ2F5XRUWSES1X.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/1/JT/XIHYQ8ZTVL6F9GCUZX1AQ2.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/9/VP/FVTPO8KZ0WPMCSQLVJE6O9.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/7U/SE9Z9QGZR7R48XEF701SHH.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/Z7/W1SXRCM1KAKBJOIZDLHZ47.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/3/C8/Z38FT77DKZLKDXTQ7PZNM4.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/CF/ZNIOCRD90Z70MMV9NMW778.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/7/WS/X084A70TPBKFLJDCV2U5PN.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/1/QL/31H7DJTVWEX04CCMX5U1SN.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/A/91/64ROQWZ22CQVFJMU4XABML.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/C/P8/0GJ9TLQE2YKOIFZ6YHG33H.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/3M/4ATOKH0ZGPCVBS85MPKAXK.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/1/OD/YPSPM063O6XAJVKSDHY2JX.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/7/GI/GZM47KS5FPIQH5TLSYC1ME.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/80/RCXALNT3NG94XMV0V6D4XE.uasset",
+				"C:/Users/Lenovo/Documents/GitProject/GitProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/E/9G/5O0J2FH2Y2ETXH3Z3HQ9GF.uasset"
+			]
+		}
+	]
+}
